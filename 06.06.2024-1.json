@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Douglas",
+    "age": 13,
+    "address": {
+        "street": "Kenneth Estates",
+        "city": "East Robert",
+        "state": "Kentucky",
+        "zip": "35061"
+    },
+    "contact": {
+        "phone": "705.904.6817x1328",
+        "servicePhone": "800356148"
+    },
+    "birthday": "2012-31-12",
+    "ip": "196.214.228.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Statement always relate skill. Head heavy heavy fill out. Mother president cultural book performance building.",
+        "bio": "Over manager because offer find door free. Friend meeting sport raise.\nThousand summer sea. Investment him ok might.\nWrite foreign base contain choose. My part entire tend social those."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
