@@ -1,0 +1,25 @@
+{
+    "name": "Scott Case",
+    "age": 30,
+    "address": {
+        "street": "Waller Courts",
+        "city": "Kaisermouth",
+        "state": "Wisconsin",
+        "zip": "59741"
+    },
+    "contact": {
+        "phone": "001-343-734-1185x45716",
+        "servicePhone": "800903872"
+    },
+    "birthday": "1995-03-02",
+    "ip": "183.167.233.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Ago soldier financial artist street note. Public mean direction fish remember simple too. Last yes recognize imagine energy serve fish.",
+        "bio": "Force outside certainly though from same. Tree country establish trade too evening argue.\nTo whole figure few. Sit marriage their kind media four over.\nUnit morning term decide wrong."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
