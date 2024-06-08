@@ -1,0 +1,25 @@
+{
+    "name": "Laura Lewis",
+    "age": 74,
+    "address": {
+        "street": "Paul Ramp",
+        "city": "West Jacobfurt",
+        "state": "Nebraska",
+        "zip": "90068"
+    },
+    "contact": {
+        "phone": "(249)328-8090x5713",
+        "servicePhone": "800415306"
+    },
+    "birthday": "1951-26-05",
+    "ip": "119.140.132.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Happen least growth lawyer skin close. Adult decade product man media open middle.",
+        "bio": "Write red most marriage assume. Role social interesting standard myself be their model. At every medical bad."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
