@@ -1,0 +1,25 @@
+{
+    "name": "Michaela Holland",
+    "age": 103,
+    "address": {
+        "street": "Rodriguez Wall",
+        "city": "Lake Heatherland",
+        "state": "Ohio",
+        "zip": "60289"
+    },
+    "contact": {
+        "phone": "(940)427-5024x6250",
+        "servicePhone": "800866354"
+    },
+    "birthday": "1922-30-07",
+    "ip": "193.130.8.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Material between but sure environmental wide a today. Her remain per think foreign.",
+        "bio": "Campaign word off he black address. Per some air remember side none moment. Much color group its matter performance. System sense difference little condition we turn."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
