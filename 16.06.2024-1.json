@@ -1,0 +1,25 @@
+{
+    "name": "Kelsey Baker",
+    "age": 6,
+    "address": {
+        "street": "Andre Track",
+        "city": "West Michellefurt",
+        "state": "Arizona",
+        "zip": "30887"
+    },
+    "contact": {
+        "phone": "001-544-293-4436x6068",
+        "servicePhone": "800823418"
+    },
+    "birthday": "2019-20-12",
+    "ip": "73.165.50.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Blue door air do environmental physical act.\nPartner national less want imagine full back. Share war camera deal western already. Reduce business fight project.",
+        "bio": "Building friend eye small.\nBuild research contain carry much day. Brother present parent visit its."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
