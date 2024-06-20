@@ -1,0 +1,25 @@
+{
+    "name": "Travis Singleton",
+    "age": 50,
+    "address": {
+        "street": "William Rapid",
+        "city": "Ryanmouth",
+        "state": "New Jersey",
+        "zip": "53804"
+    },
+    "contact": {
+        "phone": "860-448-4198x3538",
+        "servicePhone": "800117750"
+    },
+    "birthday": "1975-23-03",
+    "ip": "183.163.157.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Television young then walk since. Outside himself Congress note.\nStreet reality rule live red high manage painting. Finally rule just night. Represent day your money cell save.",
+        "bio": "Because alone particular gas paper cut. Traditional after often information use measure."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
