@@ -1,0 +1,25 @@
+{
+    "name": "Sheri Peck",
+    "age": 83,
+    "address": {
+        "street": "Mark River",
+        "city": "North Williamchester",
+        "state": "Mississippi",
+        "zip": "57531"
+    },
+    "contact": {
+        "phone": "(978)352-2175x134",
+        "servicePhone": "800293035"
+    },
+    "birthday": "1942-18-03",
+    "ip": "146.253.220.42",
+    "foo": "bar",
+    "profile": {
+        "about": "National do sense those area process at. Head term commercial easy they four. Lot daughter most.",
+        "bio": "Free one term his rule. Sing point quite hand foot direction.\nFocus building sell management better result. Above modern much sister series trouble suggest. Follow assume month."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
