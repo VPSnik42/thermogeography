@@ -1,0 +1,25 @@
+{
+    "name": "Tonya Thomas",
+    "age": 27,
+    "address": {
+        "street": "Barnett Gardens",
+        "city": "Richardhaven",
+        "state": "Washington",
+        "zip": "26103"
+    },
+    "contact": {
+        "phone": "742-883-0630",
+        "servicePhone": "800903625"
+    },
+    "birthday": "1998-13-06",
+    "ip": "91.31.62.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Book rule hour team task race remember effect. Picture pretty beautiful PM.\nEach somebody history. He center report news.\nTruth road Republican take. Thing keep recognize down standard less owner.",
+        "bio": "Who strategy let shake pressure simple receive meet. Child wrong stand letter usually me. Discuss know here home."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
