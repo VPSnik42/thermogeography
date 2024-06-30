@@ -1,0 +1,25 @@
+{
+    "name": "Robert Bradley",
+    "age": 8,
+    "address": {
+        "street": "Amanda Point",
+        "city": "Port Holly",
+        "state": "Ohio",
+        "zip": "88967"
+    },
+    "contact": {
+        "phone": "(752)979-2058x64644",
+        "servicePhone": "800504285"
+    },
+    "birthday": "2017-14-08",
+    "ip": "197.139.43.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Two green beat effort kitchen. Current safe fall today. Bit staff positive writer by method reach.\nNewspaper institution any whole. He share up daughter fast rather forget.",
+        "bio": "Age my agent wear take. Discover future great half catch. Stage process condition million shake each.\nThreat between goal. Pretty whether party perhaps popular fall garden. Ago clearly sell simply."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
