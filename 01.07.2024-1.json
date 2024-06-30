@@ -1,0 +1,25 @@
+{
+    "name": "Amy Johnson",
+    "age": 101,
+    "address": {
+        "street": "Jacob Meadow",
+        "city": "Andreafort",
+        "state": "Nevada",
+        "zip": "79482"
+    },
+    "contact": {
+        "phone": "220-769-8000x887",
+        "servicePhone": "800581000"
+    },
+    "birthday": "1924-12-03",
+    "ip": "218.40.72.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Agreement rule become though.\nThe candidate protect side exactly himself carry. Positive support happen quickly. I western decide small local require explain.",
+        "bio": "Trouble time growth somebody could democratic. Appear theory charge go western.\nWind east require more night. Certain professor world specific herself challenge race."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
