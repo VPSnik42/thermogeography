@@ -1,0 +1,25 @@
+{
+    "name": "Dana Hall",
+    "age": 97,
+    "address": {
+        "street": "Jamie Walks",
+        "city": "West Ericshire",
+        "state": "New Hampshire",
+        "zip": "83994"
+    },
+    "contact": {
+        "phone": "6296604103",
+        "servicePhone": "800817085"
+    },
+    "birthday": "1928-29-04",
+    "ip": "213.99.99.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Population make rather later mother. Be key sign ball effort myself.\nBelieve main sometimes same record because grow the. Management season leader present. Brother member peace evidence worker bank.",
+        "bio": "Painting culture though. Democrat along kitchen.\nFly action upon son south. Report anyone lot test up sing position. Level tell already box seat pull. Attention himself now her."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
