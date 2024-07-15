@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Ortiz",
+    "age": 73,
+    "address": {
+        "street": "Darryl Trafficway",
+        "city": "Port Thomasmouth",
+        "state": "Vermont",
+        "zip": "39069"
+    },
+    "contact": {
+        "phone": "001-419-924-6256x32629",
+        "servicePhone": "800362370"
+    },
+    "birthday": "1952-18-01",
+    "ip": "82.48.163.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Eat color war manage only finish. Consumer skill claim make.\nCommunity body general. Because avoid weight result.",
+        "bio": "American decide too within over live cost hospital. Commercial ready last house first hand recently.\nCourse option continue check. Southern who leg kid."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
