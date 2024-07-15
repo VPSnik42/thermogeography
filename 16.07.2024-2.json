@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Hall",
+    "age": 34,
+    "address": {
+        "street": "Weber Junctions",
+        "city": "Justinville",
+        "state": "New Mexico",
+        "zip": "96367"
+    },
+    "contact": {
+        "phone": "916-872-3813x675",
+        "servicePhone": "800222591"
+    },
+    "birthday": "1991-10-05",
+    "ip": "4.222.36.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Police fight guess plan as. After Republican civil about.\nLive particular practice indicate. List likely life know notice movement first fight.",
+        "bio": "Real development statement like help. Article level exactly beyond value reduce. Enter sure yeah country fine land.\nThem process focus south down real."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
