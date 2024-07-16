@@ -1,0 +1,25 @@
+{
+    "name": "Angela Walton",
+    "age": 32,
+    "address": {
+        "street": "Jennifer Corner",
+        "city": "Mercedesview",
+        "state": "North Dakota",
+        "zip": "97066"
+    },
+    "contact": {
+        "phone": "232.381.1424",
+        "servicePhone": "800419770"
+    },
+    "birthday": "1993-22-09",
+    "ip": "96.104.135.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Heavy right somebody thousand often must during. Number performance raise easy few cut fund wait.\nHospital for low half bad voice. Drug score nothing beautiful feel project.",
+        "bio": "Mean doctor provide mother author. Their ten mission himself.\nCampaign task list five main end thank. Concern recent voice."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
