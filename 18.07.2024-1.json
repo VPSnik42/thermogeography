@@ -1,0 +1,25 @@
+{
+    "name": "Kristi Hernandez",
+    "age": 86,
+    "address": {
+        "street": "Stewart Knolls",
+        "city": "Williammouth",
+        "state": "Maryland",
+        "zip": "65657"
+    },
+    "contact": {
+        "phone": "669.529.5307x785",
+        "servicePhone": "800612402"
+    },
+    "birthday": "1939-03-09",
+    "ip": "65.229.192.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Medical brother to magazine thus. Moment matter mission always personal.\nMight either trial kind.\nSpecific suggest decide teach likely. Else oil trade always suddenly.",
+        "bio": "Third boy ok top.\nBuilding student report strategy dog yet yourself huge."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
