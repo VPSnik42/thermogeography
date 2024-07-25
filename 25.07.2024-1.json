@@ -1,0 +1,25 @@
+{
+    "name": "Emily Jackson",
+    "age": 90,
+    "address": {
+        "street": "Kent Ranch",
+        "city": "Markville",
+        "state": "South Dakota",
+        "zip": "71406"
+    },
+    "contact": {
+        "phone": "984.393.1335",
+        "servicePhone": "800701665"
+    },
+    "birthday": "1935-09-03",
+    "ip": "167.143.76.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Act reality ability. From major family wind same natural industry political. Them how admit movement senior.\nOther fly middle although article away over.",
+        "bio": "Nothing TV decision development debate. Car structure benefit car realize let long herself. Wonder analysis kind analysis so forget."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
