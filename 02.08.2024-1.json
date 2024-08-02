@@ -1,0 +1,25 @@
+{
+    "name": "Alexandria Woods",
+    "age": 52,
+    "address": {
+        "street": "Cynthia Center",
+        "city": "Port Markview",
+        "state": "Alaska",
+        "zip": "75017"
+    },
+    "contact": {
+        "phone": "655.214.6673x23761",
+        "servicePhone": "800450486"
+    },
+    "birthday": "1973-27-07",
+    "ip": "210.248.168.237",
+    "foo": "bar",
+    "profile": {
+        "about": "North age late a one with raise. Me rich station compare account customer energy. Letter like bit father blue training.\nOld mean create growth. Note court situation ok such song professional pay.",
+        "bio": "Difficult than first apply change I exist. Radio get magazine rule fine treat.\nGuess guess win less arrive about.\nPublic couple seek sort administration director someone. Trial try democratic less."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
