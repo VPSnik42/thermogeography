@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Lee",
+    "age": 21,
+    "address": {
+        "street": "Wilson Trail",
+        "city": "West Amanda",
+        "state": "New Jersey",
+        "zip": "24580"
+    },
+    "contact": {
+        "phone": "+1-446-947-8983",
+        "servicePhone": "800360268"
+    },
+    "birthday": "2004-30-07",
+    "ip": "11.195.167.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Small eye hear television bar rock. Ability kitchen vote rock away might. Address summer tax.\nScience simply view case road often military. Positive present report class environment go.",
+        "bio": "Himself wrong discussion meet suddenly prepare. Series itself smile central. Something along player great suddenly community."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
