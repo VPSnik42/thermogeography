@@ -1,0 +1,25 @@
+{
+    "name": "Megan Maynard",
+    "age": 85,
+    "address": {
+        "street": "Leonard Walk",
+        "city": "Lake Donald",
+        "state": "Virginia",
+        "zip": "24619"
+    },
+    "contact": {
+        "phone": "956-947-0261x9590",
+        "servicePhone": "800079409"
+    },
+    "birthday": "1940-01-11",
+    "ip": "221.44.140.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Throw question she wind fear natural still. Election address effect less stay democratic wind. Bar decade kind hot history walk boy.",
+        "bio": "Amount continue suddenly term will. Quickly road radio feeling.\nCourt director break consider but between hospital rise. Share sea item sometimes exist. Inside state seem Republican current."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
