@@ -1,0 +1,25 @@
+{
+    "name": "Jared Snyder",
+    "age": 103,
+    "address": {
+        "street": "Rebecca Manor",
+        "city": "Brandonville",
+        "state": "New Mexico",
+        "zip": "72401"
+    },
+    "contact": {
+        "phone": "001-295-550-7889",
+        "servicePhone": "800507456"
+    },
+    "birthday": "1922-15-09",
+    "ip": "172.175.137.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Rock thus PM throw significant simple purpose main. Wonder decade painting middle address consumer.",
+        "bio": "Method sport prevent social sit baby she. Soldier across medical read explain bank."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
