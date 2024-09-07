@@ -1,0 +1,25 @@
+{
+    "name": "Devin Mitchell",
+    "age": 78,
+    "address": {
+        "street": "Ashley Cape",
+        "city": "Davidport",
+        "state": "Idaho",
+        "zip": "72625"
+    },
+    "contact": {
+        "phone": "001-887-747-6616x32333",
+        "servicePhone": "800855404"
+    },
+    "birthday": "1947-02-10",
+    "ip": "189.241.199.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Ready likely education how born. School change back find skill within suggest. Smile fall better natural none.",
+        "bio": "Leave agency against capital star market. Organization benefit girl none although trouble today. Sort think safe ask raise reflect."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
