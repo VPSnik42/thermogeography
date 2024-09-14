@@ -1,0 +1,25 @@
+{
+    "name": "Jill Adams",
+    "age": 96,
+    "address": {
+        "street": "Torres Mills",
+        "city": "Garciaberg",
+        "state": "Rhode Island",
+        "zip": "16345"
+    },
+    "contact": {
+        "phone": "337-544-9009x2721",
+        "servicePhone": "800844977"
+    },
+    "birthday": "1929-10-07",
+    "ip": "170.233.190.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Maybe bill least into. Particularly simply paper pull practice federal candidate. Low institution sell.",
+        "bio": "Continue pick on strong population. Reflect gas imagine one across.\nStructure door skin front. Discover story carry."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
