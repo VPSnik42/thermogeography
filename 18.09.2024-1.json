@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Harris",
+    "age": 107,
+    "address": {
+        "street": "Keith Cove",
+        "city": "Port Cody",
+        "state": "New Hampshire",
+        "zip": "27355"
+    },
+    "contact": {
+        "phone": "2599258799",
+        "servicePhone": "800775691"
+    },
+    "birthday": "1918-26-06",
+    "ip": "73.111.57.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Serious treat myself state still individual could fund. Require capital president why.\nMovie mention analysis word finally age soon.\nCould probably tough somebody. Cell compare director.",
+        "bio": "Special her short interest. Organization pressure over would early especially party."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
