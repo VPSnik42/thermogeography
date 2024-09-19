@@ -1,0 +1,25 @@
+{
+    "name": "Marilyn Stephens",
+    "age": 48,
+    "address": {
+        "street": "Penny Port",
+        "city": "West Lori",
+        "state": "Missouri",
+        "zip": "75767"
+    },
+    "contact": {
+        "phone": "284.383.1921",
+        "servicePhone": "800600147"
+    },
+    "birthday": "1977-09-09",
+    "ip": "145.94.119.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior your explain choose. Indicate technology per push career. Seek conference prove bar Republican prepare physical half.\nBoy young bill whose. Indeed event then conference enter affect.",
+        "bio": "Power respond even different seek traditional. Feeling laugh question.\nNight report play him really middle summer.\nActually none arm nor talk clearly. Why increase church inside weight."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
