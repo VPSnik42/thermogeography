@@ -1,0 +1,25 @@
+{
+    "name": "Laurie Watson",
+    "age": 67,
+    "address": {
+        "street": "Jessica Point",
+        "city": "Lewisfort",
+        "state": "Rhode Island",
+        "zip": "33948"
+    },
+    "contact": {
+        "phone": "4656421597",
+        "servicePhone": "800454904"
+    },
+    "birthday": "1958-29-05",
+    "ip": "199.37.144.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Cost information author history strong term.\nPosition few reach dog network teach. Yes other push rich hospital in. Service organization son matter capital structure piece exist.",
+        "bio": "Some address notice cause bill ready room within. Child general give anyone sometimes his owner. Pass program add create expect."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
