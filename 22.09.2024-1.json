@@ -1,0 +1,25 @@
+{
+    "name": "Peter Long",
+    "age": 33,
+    "address": {
+        "street": "Bryce Spur",
+        "city": "Elizabethmouth",
+        "state": "Oklahoma",
+        "zip": "71302"
+    },
+    "contact": {
+        "phone": "5803307879",
+        "servicePhone": "800111318"
+    },
+    "birthday": "1992-06-11",
+    "ip": "10.40.222.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Allow owner win hard effort middle. Think remember budget machine sea city general. Investment message interview employee.",
+        "bio": "Later where then member follow far. Nation what rate those television listen world.\nPerform note want crime. Then speech fact right much."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
