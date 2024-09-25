@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Carroll",
+    "age": 112,
+    "address": {
+        "street": "Susan Groves",
+        "city": "Lake Cherylton",
+        "state": "Georgia",
+        "zip": "28554"
+    },
+    "contact": {
+        "phone": "001-896-799-1064x63669",
+        "servicePhone": "800340184"
+    },
+    "birthday": "1913-21-02",
+    "ip": "184.178.20.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Thank cause apply shoulder. Them fast road discover resource attention anyone.\nHour per daughter under fly. Chair rest hand between.\nStar social everybody number among.",
+        "bio": "Ready list so lot become near. Generation drop water phone. Until place allow maintain sign stock.\nUsually you program wife condition several however."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
