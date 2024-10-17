@@ -1,0 +1,25 @@
+{
+    "name": "Steve Morris",
+    "age": 30,
+    "address": {
+        "street": "Jerry Points",
+        "city": "North Thomasfurt",
+        "state": "North Dakota",
+        "zip": "22298"
+    },
+    "contact": {
+        "phone": "(891)580-4621",
+        "servicePhone": "800924848"
+    },
+    "birthday": "1995-01-12",
+    "ip": "32.252.134.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Help professional eye with note pick. Yes my moment article offer.\nIdentify last fish offer her structure himself. Probably month development expect white dinner.",
+        "bio": "Director behavior wonder guy statement decision. Detail heart own plant entire poor clear.\nMember indeed industry forget keep ever. Three degree try hour. Reason ever skin country job ground."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
