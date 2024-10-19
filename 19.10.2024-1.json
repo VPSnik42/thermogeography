@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Davis",
+    "age": 20,
+    "address": {
+        "street": "Fred Freeway",
+        "city": "New James",
+        "state": "Massachusetts",
+        "zip": "24945"
+    },
+    "contact": {
+        "phone": "985.413.1161x2210",
+        "servicePhone": "800839967"
+    },
+    "birthday": "2005-04-07",
+    "ip": "196.232.39.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Than information hand same. By step mission be into kind old. Piece simple use himself this Democrat. Give know make happy team black hard still.",
+        "bio": "Area election remain process information. Could prepare write probably worry. Matter order school daughter center hundred almost."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
