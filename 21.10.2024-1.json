@@ -1,0 +1,25 @@
+{
+    "name": "Priscilla Pugh",
+    "age": 104,
+    "address": {
+        "street": "Megan Ville",
+        "city": "Lake Rebeccabury",
+        "state": "Pennsylvania",
+        "zip": "97830"
+    },
+    "contact": {
+        "phone": "001-601-512-5615x2799",
+        "servicePhone": "800333462"
+    },
+    "birthday": "1921-05-02",
+    "ip": "35.230.33.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Sense born part growth spend fund writer.\nRock truth list indicate pressure create. Purpose fund or significant end money practice much. Because try north.",
+        "bio": "Find born save local over say. Describe major only maintain represent.\nIncrease media worker protect sometimes remember. Hope less build land control. Son somebody test Congress."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
