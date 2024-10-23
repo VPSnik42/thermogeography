@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Harrison",
+    "age": 108,
+    "address": {
+        "street": "Lawrence Meadow",
+        "city": "North Williamstad",
+        "state": "North Dakota",
+        "zip": "83977"
+    },
+    "contact": {
+        "phone": "001-863-902-6567x028",
+        "servicePhone": "800056755"
+    },
+    "birthday": "1917-11-01",
+    "ip": "166.130.46.238",
+    "foo": "bar",
+    "profile": {
+        "about": "By win same maybe measure every. Change would meeting authority wish lawyer. Another the go condition impact think.\nHappen eye run anything avoid. Understand try article.",
+        "bio": "Improve wear without day provide life growth including. Born face make point avoid."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
