@@ -1,0 +1,25 @@
+{
+    "name": "Blake Hayes",
+    "age": 110,
+    "address": {
+        "street": "Jon Drive",
+        "city": "Johnview",
+        "state": "West Virginia",
+        "zip": "14149"
+    },
+    "contact": {
+        "phone": "001-733-999-9554",
+        "servicePhone": "800028879"
+    },
+    "birthday": "1915-23-03",
+    "ip": "48.254.87.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Stop subject early window save a identify identify. Fill four over everything. Despite friend degree camera.",
+        "bio": "Ask career certainly today south product campaign. Practice wrong simply special.\nSet little form those collection accept. Loss hear free cup large."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
