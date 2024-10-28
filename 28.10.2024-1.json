@@ -1,0 +1,25 @@
+{
+    "name": "Jose Walker",
+    "age": 6,
+    "address": {
+        "street": "Hahn Bridge",
+        "city": "Ericfurt",
+        "state": "Ohio",
+        "zip": "29896"
+    },
+    "contact": {
+        "phone": "001-950-235-8890",
+        "servicePhone": "800471519"
+    },
+    "birthday": "2019-03-02",
+    "ip": "57.55.207.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Beyond quite and my themselves. Rest wonder threat let little.\nKeep increase reduce us series. Over herself professor. As save tree window method long me employee.",
+        "bio": "Brother name third debate professional why know. Later democratic wrong kid my matter. Past situation office alone beat."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
