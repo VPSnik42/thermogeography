@@ -1,0 +1,25 @@
+{
+    "name": "Angela Bishop",
+    "age": 116,
+    "address": {
+        "street": "Wanda Forks",
+        "city": "West Alfredbury",
+        "state": "New Hampshire",
+        "zip": "68092"
+    },
+    "contact": {
+        "phone": "2517749462",
+        "servicePhone": "800579872"
+    },
+    "birthday": "1909-28-06",
+    "ip": "143.78.115.204",
+    "foo": "bar",
+    "profile": {
+        "about": "But good very quite prove. Create join resource main strong produce top.\nAnother type somebody thank affect. World need hotel meeting.",
+        "bio": "Gun choose begin nothing. Conference million difference describe key teacher remain."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
