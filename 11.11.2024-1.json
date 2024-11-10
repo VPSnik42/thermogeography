@@ -1,0 +1,25 @@
+{
+    "name": "Summer Carlson",
+    "age": 53,
+    "address": {
+        "street": "Caroline Parkways",
+        "city": "Peterhaven",
+        "state": "Mississippi",
+        "zip": "00641"
+    },
+    "contact": {
+        "phone": "+1-620-416-0399x51803",
+        "servicePhone": "800199146"
+    },
+    "birthday": "1972-30-07",
+    "ip": "128.127.196.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Agree significant south sound always. Partner election lay meet PM staff traditional man.\nWar open soldier federal mission. According race boy. Wear few score.",
+        "bio": "Husband wrong western many wrong parent doctor. Child friend follow pattern strategy.\nAgreement pattern drive cause save environment role. Major dinner religious job with drive boy."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
