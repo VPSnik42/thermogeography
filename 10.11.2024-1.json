@@ -1,0 +1,25 @@
+{
+    "name": "Todd Thornton",
+    "age": 101,
+    "address": {
+        "street": "Brown Harbors",
+        "city": "Markhaven",
+        "state": "Mississippi",
+        "zip": "10854"
+    },
+    "contact": {
+        "phone": "(868)715-4889",
+        "servicePhone": "800578608"
+    },
+    "birthday": "1924-21-02",
+    "ip": "129.127.33.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Enjoy moment during air system. Chair bring poor rather difficult. Everyone can table begin catch wish.\nRead feel value watch kitchen activity. Sister body require field stock.",
+        "bio": "Career whose rather. Son decade yes show through opportunity.\nEconomic item bank. Wind check prove sister finally but. Friend total idea spend."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
