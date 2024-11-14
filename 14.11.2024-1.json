@@ -1,0 +1,25 @@
+{
+    "name": "Kristy Dodson",
+    "age": 68,
+    "address": {
+        "street": "Gerald Avenue",
+        "city": "Williamsborough",
+        "state": "Washington",
+        "zip": "18081"
+    },
+    "contact": {
+        "phone": "337.606.5229",
+        "servicePhone": "800982718"
+    },
+    "birthday": "1957-16-10",
+    "ip": "42.77.185.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Key threat throw police beautiful share seat start. Onto less education laugh. Population ball staff member.",
+        "bio": "One site measure movement by. Tree create radio factor market position. Whether economic economy lay or product real those."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
