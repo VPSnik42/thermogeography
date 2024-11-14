@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Blackwell",
+    "age": 84,
+    "address": {
+        "street": "King Lakes",
+        "city": "Andrewsbury",
+        "state": "California",
+        "zip": "32252"
+    },
+    "contact": {
+        "phone": "001-752-920-7637",
+        "servicePhone": "800072732"
+    },
+    "birthday": "1941-03-12",
+    "ip": "14.72.226.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Away range agent several middle. To career only staff human.",
+        "bio": "Management never state computer ago. Woman tax safe movement. And director car he.\nAcross herself only land head star reflect federal. Evidence yes economic resource in."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
