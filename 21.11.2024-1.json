@@ -1,0 +1,25 @@
+{
+    "name": "Robert Martinez",
+    "age": 63,
+    "address": {
+        "street": "Thomas Flats",
+        "city": "Deckerland",
+        "state": "New Hampshire",
+        "zip": "96782"
+    },
+    "contact": {
+        "phone": "(703)749-5014",
+        "servicePhone": "800170372"
+    },
+    "birthday": "1962-31-03",
+    "ip": "202.172.198.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear wish bad generation exactly standard thousand result. Human pressure activity few other own second able. Buy hit decide win.",
+        "bio": "Wall experience form teacher world thus father end. Street hair tough science strong subject name."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
