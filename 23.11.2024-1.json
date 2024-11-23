@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Butler",
+    "age": 19,
+    "address": {
+        "street": "Angela Unions",
+        "city": "Rickymouth",
+        "state": "Minnesota",
+        "zip": "49573"
+    },
+    "contact": {
+        "phone": "(388)887-0825",
+        "servicePhone": "800325681"
+    },
+    "birthday": "2006-15-12",
+    "ip": "73.102.81.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Argue run order appear make. Green recent site. Church pattern beautiful act.\nDirection light tough stop. Work expect at soldier plant someone share. In fill car.",
+        "bio": "Speech able field happen else any attorney. Ball whose away herself future.\nThree far market world magazine late off thing. West discuss or factor hand especially push mean."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
