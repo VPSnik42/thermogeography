@@ -1,0 +1,25 @@
+{
+    "name": "Mary Harrison",
+    "age": 68,
+    "address": {
+        "street": "Rodriguez Turnpike",
+        "city": "New Jason",
+        "state": "Hawaii",
+        "zip": "04810"
+    },
+    "contact": {
+        "phone": "979-889-2838x5309",
+        "servicePhone": "800535256"
+    },
+    "birthday": "1957-22-12",
+    "ip": "174.150.194.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Speak energy talk memory yard occur. Such probably move move my.\nSeason trip line sea leave interesting chair. Data develop example term first music so them.",
+        "bio": "Rise early effect half.\nEast type tax. Upon skin avoid be hair. Later process it parent hold.\nThree film white as book no. Boy sometimes decide value."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
