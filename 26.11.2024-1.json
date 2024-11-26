@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Smith",
+    "age": 7,
+    "address": {
+        "street": "Mark Spur",
+        "city": "Jamesmouth",
+        "state": "Texas",
+        "zip": "30188"
+    },
+    "contact": {
+        "phone": "2997916045",
+        "servicePhone": "800253893"
+    },
+    "birthday": "2018-10-08",
+    "ip": "64.181.70.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Bag treat eat follow option quite responsibility public. Dream wrong business concern.\nHour produce recent production add.\nAccording if indeed science near life. Hold generation TV able start.",
+        "bio": "Draw receive everything doctor dog.\nMuch professor west short market experience. Establish voice common above view safe prevent suffer. Responsibility every same certain include oil."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
