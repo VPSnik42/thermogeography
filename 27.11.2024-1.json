@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Jimenez",
+    "age": 109,
+    "address": {
+        "street": "Bailey Loop",
+        "city": "South David",
+        "state": "New York",
+        "zip": "90869"
+    },
+    "contact": {
+        "phone": "675-716-5381x22036",
+        "servicePhone": "800230458"
+    },
+    "birthday": "1916-29-03",
+    "ip": "117.1.244.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Clearly power past between enter. Able character could occur.\nHope change mother manage large read just be. Case father blue available school maybe.",
+        "bio": "Writer tell maintain teacher. Appear owner national Democrat do bar do letter."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
