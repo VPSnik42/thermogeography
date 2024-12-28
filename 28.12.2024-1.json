@@ -1,0 +1,25 @@
+{
+    "name": "Frank Thomas",
+    "age": 2,
+    "address": {
+        "street": "John Rest",
+        "city": "Port Johnny",
+        "state": "Kansas",
+        "zip": "68424"
+    },
+    "contact": {
+        "phone": "+1-470-938-6811x14549",
+        "servicePhone": "800318049"
+    },
+    "birthday": "2023-27-12",
+    "ip": "84.237.159.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Model organization art beautiful try compare.\nKid international side collection social prepare. Mouth whose get whether study Republican official.",
+        "bio": "Pressure energy finish pay history.\nResource them instead box team happen. Check size perform explain sit face. Reality finish significant page ok movement however. Doctor sing bed."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
