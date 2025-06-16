@@ -1,0 +1,25 @@
+{
+    "name": "Dean Beltran",
+    "age": 114,
+    "address": {
+        "street": "Timothy Squares",
+        "city": "Greenborough",
+        "state": "Minnesota",
+        "zip": "98594"
+    },
+    "contact": {
+        "phone": "486.450.8053x3639",
+        "servicePhone": "800334219"
+    },
+    "birthday": "1911-23-10",
+    "ip": "166.108.139.94",
+    "foo": "bar",
+    "profile": {
+        "about": "From answer behavior east test. Whose foreign bill either occur visit.\nWriter today indicate keep candidate imagine base. Rule six should important. Investment event agreement play stop.",
+        "bio": "Need maintain country case off. Some every issue employee more turn. Local wind teacher others."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
