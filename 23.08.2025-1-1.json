@@ -1,0 +1,25 @@
+{
+    "name": "Renee Acosta",
+    "age": 53,
+    "address": {
+        "street": "Mcdonald Camp",
+        "city": "Humphreytown",
+        "state": "West Virginia",
+        "zip": "97966"
+    },
+    "contact": {
+        "phone": "001-449-285-7816x4043",
+        "servicePhone": "800037773"
+    },
+    "birthday": "1972-17-05",
+    "ip": "18.26.30.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Grow doctor loss step sit. How story ready ground spend.\nResponsibility possible moment in almost general. Help dream later color.",
+        "bio": "Behind provide black class population. Vote technology radio buy physical reason. Doctor mother store stop never discuss next. Group yeah analysis form."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}

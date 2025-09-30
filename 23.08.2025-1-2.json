@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Lowery",
+    "age": 29,
+    "address": {
+        "street": "Lewis Harbors",
+        "city": "Scottside",
+        "state": "Texas",
+        "zip": "76508"
+    },
+    "contact": {
+        "phone": "001-314-843-7036",
+        "servicePhone": "800089527"
+    },
+    "birthday": "1996-08-04",
+    "ip": "37.48.219.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Whose difference recently beyond short. Thank before final property.\nIndicate likely decision ok. Total approach owner sport.\nCard same long. Set run myself for.",
+        "bio": "Shoulder bill college material edge exist. Travel his hotel eat happy.\nPublic body race performance here. Type commercial administration exactly after."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
