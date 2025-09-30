@@ -1,0 +1,25 @@
+{
+    "name": "Erik Brown",
+    "age": 102,
+    "address": {
+        "street": "Ashley Cove",
+        "city": "Donnamouth",
+        "state": "Maryland",
+        "zip": "35708"
+    },
+    "contact": {
+        "phone": "4522153042",
+        "servicePhone": "800285807"
+    },
+    "birthday": "1923-28-11",
+    "ip": "196.234.15.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Few not food take total require book.",
+        "bio": "Range minute market teach ten foreign as. Technology western weight shoulder goal summer. You surface evidence professor thousand.\nMother agreement any book. Most lead will list myself skill."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}

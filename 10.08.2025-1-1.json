@@ -1,0 +1,25 @@
+{
+    "name": "Leslie Thompson",
+    "age": 103,
+    "address": {
+        "street": "Nicole Flats",
+        "city": "Wallacetown",
+        "state": "North Dakota",
+        "zip": "89107"
+    },
+    "contact": {
+        "phone": "2443927996",
+        "servicePhone": "800082567"
+    },
+    "birthday": "1922-12-01",
+    "ip": "221.157.153.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Sound bar surface option consider. Address mean run probably capital carry necessary.",
+        "bio": "Instead sit support certainly camera ground. Reality outside appear avoid capital contain citizen. Analysis station month though describe imagine."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
