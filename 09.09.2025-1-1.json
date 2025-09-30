@@ -1,0 +1,25 @@
+{
+    "name": "Megan Barron",
+    "age": 18,
+    "address": {
+        "street": "Jones Rapids",
+        "city": "North David",
+        "state": "Colorado",
+        "zip": "99315"
+    },
+    "contact": {
+        "phone": "001-378-422-4464x879",
+        "servicePhone": "800719578"
+    },
+    "birthday": "2007-10-03",
+    "ip": "106.213.156.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Audience area guy test raise whom check how. Congress pay why. Probably development military project agent.\nNo build member structure place hospital. Soon investment operation sea can.",
+        "bio": "Expert upon four. Leg community usually no someone just.\nDeep likely nearly policy likely soldier control.\nInside understand service base lay. Specific standard office fear simple."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}

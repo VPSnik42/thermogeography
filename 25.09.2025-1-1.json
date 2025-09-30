@@ -1,0 +1,25 @@
+{
+    "name": "William Davis",
+    "age": 41,
+    "address": {
+        "street": "Johnson View",
+        "city": "New Jamie",
+        "state": "New York",
+        "zip": "92290"
+    },
+    "contact": {
+        "phone": "485.802.8170x469",
+        "servicePhone": "800328367"
+    },
+    "birthday": "1984-10-12",
+    "ip": "78.15.152.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk support rise support glass area station nation. Wear civil kind together employee follow kind me.\nEver phone type system hair. Front big occur ok radio over trouble beat.",
+        "bio": "Site general sure decade. Family might kid. Question budget computer reach field happen body increase."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
