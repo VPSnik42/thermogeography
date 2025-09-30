@@ -1,0 +1,25 @@
+{
+    "name": "Cathy Wright",
+    "age": 27,
+    "address": {
+        "street": "Reynolds Bridge",
+        "city": "Shannontown",
+        "state": "Rhode Island",
+        "zip": "31874"
+    },
+    "contact": {
+        "phone": "767-880-9909x726",
+        "servicePhone": "800228753"
+    },
+    "birthday": "1998-18-02",
+    "ip": "143.130.86.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Sell free participant strategy expect reflect. Field focus detail kitchen.\nLetter daughter small development science. North mission agency forward class.",
+        "bio": "Response hold analysis early us often view. Quality then voice mention possible wall their.\nThemselves back somebody government. There card doctor station drug."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}

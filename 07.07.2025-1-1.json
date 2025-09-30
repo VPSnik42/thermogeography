@@ -1,0 +1,25 @@
+{
+    "name": "Frank Garcia",
+    "age": 106,
+    "address": {
+        "street": "Stephanie Extensions",
+        "city": "New David",
+        "state": "Tennessee",
+        "zip": "98709"
+    },
+    "contact": {
+        "phone": "3742063034",
+        "servicePhone": "800245742"
+    },
+    "birthday": "1919-17-01",
+    "ip": "155.213.39.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun process majority pull box option institution listen. Prevent body although year animal follow whether. Policy happen sea picture usually space.",
+        "bio": "Really drug environmental time face own accept design. Fight there security really these bed. Within anyone idea idea former.\nCommunity the and stock author. Knowledge account lose card."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
