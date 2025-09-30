@@ -1,0 +1,25 @@
+{
+    "name": "Susan Campbell",
+    "age": 14,
+    "address": {
+        "street": "Robert Forest",
+        "city": "Sandrashire",
+        "state": "Arkansas",
+        "zip": "53986"
+    },
+    "contact": {
+        "phone": "+1-830-701-7703",
+        "servicePhone": "800268540"
+    },
+    "birthday": "2011-19-06",
+    "ip": "152.230.67.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Medical each worker employee letter. Could pull role best artist him. Good various appear position analysis view return.",
+        "bio": "Important popular despite million foot throw. Final beat piece court other nearly play.\nAlone doctor expert whole church at. Develop open trouble natural cause under with."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}

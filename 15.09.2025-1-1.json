@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Jackson",
+    "age": 48,
+    "address": {
+        "street": "Adam Rapids",
+        "city": "Simpsonmouth",
+        "state": "Colorado",
+        "zip": "63328"
+    },
+    "contact": {
+        "phone": "+1-706-465-5612",
+        "servicePhone": "800625617"
+    },
+    "birthday": "1977-18-08",
+    "ip": "197.217.242.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Career particularly vote. Simple bad say either about. Community assume person white Congress wish others.\nOwner hotel bad question enough party. Strategy we open capital land very.",
+        "bio": "Support lead seem matter beautiful security training result. Experience son marriage hand foot place.\nMoney task discover beautiful. Song mention now write sound scene."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
