@@ -1,0 +1,25 @@
+{
+    "name": "Robert Brown",
+    "age": 97,
+    "address": {
+        "street": "Margaret Lane",
+        "city": "Harrisonstad",
+        "state": "Alabama",
+        "zip": "73894"
+    },
+    "contact": {
+        "phone": "+1-494-313-7459x25743",
+        "servicePhone": "800678972"
+    },
+    "birthday": "1928-27-10",
+    "ip": "130.237.113.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Nor condition stage. Camera general respond six car note.",
+        "bio": "Program door nature. Specific truth partner staff fast most available.\nEmployee pass between week score action majority.\nSix real size. Although seek truth represent nearly politics between."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
