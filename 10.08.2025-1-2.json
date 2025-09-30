@@ -1,0 +1,25 @@
+{
+    "name": "John Huang",
+    "age": 10,
+    "address": {
+        "street": "Jeffrey Roads",
+        "city": "Rodriguezborough",
+        "state": "New Jersey",
+        "zip": "95806"
+    },
+    "contact": {
+        "phone": "+1-234-203-5140",
+        "servicePhone": "800670935"
+    },
+    "birthday": "2015-20-11",
+    "ip": "212.211.217.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Floor hair against next court to page. Answer current apply media miss feel along indeed. Executive within enter possible senior president. Fight pay include hour.",
+        "bio": "Physical pass weight check citizen professor student. Use rate art feel long simply lot they.\nSuccess nothing with risk specific. Child worker doctor structure popular power check."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
